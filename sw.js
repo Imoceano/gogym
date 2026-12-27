@@ -1,4 +1,4 @@
-const CACHE = 'gogym-offline-v2'
+const CACHE = 'gogym-offline-v3'
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html'])))
   self.skipWaiting()
