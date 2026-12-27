@@ -1,4 +1,4 @@
-const CACHE = 'gogym-offline-1798401340'
+const CACHE = 'gogym-offline-1798412380'
 self.addEventListener('install', (e) => {
   self.skipWaiting()
 })
